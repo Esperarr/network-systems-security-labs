@@ -1,0 +1,47 @@
+syntax = "proto3";
+
+package udpfiletransfer;
+
+message Header {
+  string version = 1;         // 协议版本号
+  string request_id = 2;      // 请求ID，用于区分并发请求
+  uint32 sequence_number = 3; // 序列号，用于检测数据顺序
+  map<string, string> extensions = 4; // 扩展字段，支持未来功能
+}
+
+message Request {
+  enum CommandType {
+    AUTH = 0;       // 认证请求
+    FILE_INFO = 1;  // 请求文件信息
+    FILE_DATA = 2;  // 请求文件数据
+    RETRY = 3;      // 请求重传丢失的数据块
+  }
+  Header header = 1;
+  CommandType command = 2;
+  string username = 3;  // 认证时使用
+  string password = 4;  // 认证时使用
+  string filename = 5;  // 请求的文件名
+  uint64 chunk_id = 6;  // 需要下载的块编号
+}
+
+message Response {
+  enum StatusCode {
+    SUCCESS = 0;            // 成功
+    ERROR_AUTH_FAILED = 1;  // 认证失败
+    ERROR_NOT_FOUND = 2;    // 文件未找到
+    ERROR_INVALID_CHUNK = 3;// 无效的块请求
+  }
+  Header header = 1;
+  StatusCode status = 2;
+  string filename = 3;
+  uint64 chunk_id = 4;
+  bytes data = 5;    // 文件块数据
+  uint32 checksum = 6; // 校验和，用于数据完整性验证
+}
+
+message FileInfo {
+  Header header = 1;
+  string filename = 2;
+  uint64 total_chunks = 3;  // 文件总块数
+  uint64 chunk_size = 4;    // 每个块的大小
+}

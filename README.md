@@ -17,9 +17,9 @@ systems-level attack surfaces connect in practice.
 
 | Track | Focus | Representative work |
 | --- | --- | --- |
-| [`network-systems`](network-systems/) | Protocol implementation and packet analysis | Multi-client TCP chat and file transfer, parity/CRC simulation, LS and DV routing, Wireshark analysis |
+| [`network-systems`](network-systems/) | Protocol implementation and packet analysis | TCP chat and file transfer, UDP protocol exercises, TCP handshake analysis, parity/CRC simulation, routing, and Wireshark analysis |
 | [`security-labs`](security-labs/) | Applied cryptography and security engineering | Bellovin-Merritt password authentication, Spectre side channel, XSS/SQL injection/CSRF demonstrations and defenses |
-| [`network-security-analysis`](network-security-analysis/) | Network attack and analysis reports | ARP/ICMP tracing, ARP cache poisoning, DNS cache poisoning, TLS/PKI, Ghidra analysis, Web SQL injection |
+| [`network-security-analysis`](network-security-analysis/) | Network attack and analysis reports | ARP/ICMP tracing, ARP and DNS cache poisoning, TLS/PKI, Ghidra analysis, Web SQL injection, and additional course reports |
 
 ## Technical highlights
 
@@ -49,7 +49,8 @@ systems-level attack surfaces connect in practice.
 │   ├── tcp-chat/
 │   ├── error-detection/
 │   ├── routing/
-│   └── packet-analysis/
+│   ├── packet-analysis/
+│   └── course-projects/
 ├── security-labs/
 │   ├── password-authentication/
 │   ├── spectre-side-channel/
@@ -61,7 +62,10 @@ systems-level attack surfaces connect in practice.
     ├── 03-dns-cache-poisoning.pdf
     ├── 04-tls-vpn.pdf
     ├── 05-reverse-engineering-ghidra.pdf
-    └── 06-web-sql-injection.pdf
+    ├── 06-web-sql-injection.pdf
+    ├── 07-network-security-lab-1.pdf
+    ├── 08-network-security-report.pdf
+    └── README.md
 ```
 
 ## Quick start
@@ -158,3 +162,5 @@ The projects were developed with course specifications, public protocol
 descriptions, and selected public references. Original reports retain their
 attribution sections. No new repository-wide license is declared here; consult
 the individual materials and their cited sources before redistribution.
+
+
