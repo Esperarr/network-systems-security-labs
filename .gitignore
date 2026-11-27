@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local application state
+*.db
+huadb_data/
+
+# Compiled output
+*.exe
+*.o
+*.out
+spectre
+ls
+dv
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Local routing input/output
+network-systems/routing/LS.in
+network-systems/routing/DV.in
+
+# Local chat transfer directories
+network-systems/tcp-chat/client_data/*
+!network-systems/tcp-chat/client_data/.gitkeep
+network-systems/tcp-chat/server_data/*
+!network-systems/tcp-chat/server_data/.gitkeep
