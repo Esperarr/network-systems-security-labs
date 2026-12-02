@@ -1,7 +1,7 @@
 # Security Engineering Labs
 
-Three isolated studies of authentication, microarchitectural side channels, and
-Web application vulnerabilities.
+Authentication, microarchitectural side-channel, and Web application security
+experiments.
 
 > These projects intentionally include insecure designs and local attack
 > demonstrations. Use them only in authorized laboratory environments.

@@ -1,45 +1,34 @@
-# Network Systems & Security Portfolio
+# Network Systems & Security
 
-Three connected tracks of systems work across network programming, applied
-security, and offensive/defensive network analysis. The repository combines
-executable Python and C++ projects with protocol analysis, attack
-reproductions, mitigation comparisons, screenshots, and technical reports.
+A collection of network programming, application security, and network analysis
+projects. It includes Python and C++ implementations, protocol captures, attack
+reproductions, mitigation comparisons, and technical reports.
 
-The goal is to show how low-level network behavior, application security, and
-systems-level attack surfaces connect in practice.
+The vulnerable applications and attack examples are for isolated lab
+environments. Run them only against systems you own or are authorized to test.
 
-> **Educational use only.** This repository contains intentionally vulnerable
-> applications and proof-of-concept attack code for isolated laboratory
-> environments. Do not deploy or run these materials against systems without
-> explicit authorization.
+## Projects
 
-## Three tracks
-
-| Track | Focus | Representative work |
+| Directory | Focus | Representative work |
 | --- | --- | --- |
 | [`network-systems`](network-systems/) | Protocol implementation and packet analysis | TCP chat and file transfer, UDP protocol exercises, TCP handshake analysis, parity/CRC simulation, routing, and Wireshark analysis |
 | [`security-labs`](security-labs/) | Applied cryptography and security engineering | Bellovin-Merritt password authentication, Spectre side channel, XSS/SQL injection/CSRF demonstrations and defenses |
-| [`network-security-analysis`](network-security-analysis/) | Network attack and analysis reports | ARP/ICMP tracing, ARP and DNS cache poisoning, TLS/PKI, Ghidra analysis, Web SQL injection, and additional course reports |
+| [`network-security-analysis`](network-security-analysis/) | Network attack and analysis reports | ARP/ICMP tracing, ARP and DNS cache poisoning, TLS/PKI, Ghidra analysis, Web SQL injection, and network-security reports |
 
-## Technical highlights
+## Technical overview
 
-- Built a concurrent TCP client/server system with multiple clients, automatic
-  or manual replies, graceful shutdown, and binary file transfer.
-- Modeled bit errors with parity and CRC-8, including configurable noisy
-  channels and undetected-error accounting.
-- Implemented link-state and distance-vector routing with processing, queuing,
-  transmission, and propagation delays in the path cost.
-- Implemented a password-authenticated key-exchange protocol using a
-  password-derived key, RSA key transport, and DES-protected nonce exchange.
-- Reproduced a cache-timing side channel around speculative execution and
-  measured per-byte confidence while recovering a test string.
-- Demonstrated reflected and stored XSS, SQL authentication bypass, and CSRF,
-  then compared each vulnerable route with a mitigation-focused variant.
-- Analyzed ARP/ICMP behavior across subnet boundaries and incorrect netmasks.
-- Reproduced ARP cache poisoning, DNS cache poisoning, and Web SQL injection in
-  isolated network setups.
-- Built a certificate-authority-backed TLS service and inspected unknown
-  binaries with Ghidra.
+The network implementations cover a concurrent TCP client/server with file
+transfer, parity and CRC-8 error detection over a configurable noisy channel,
+and link-state and distance-vector routing with queuing, transmission, and
+propagation delays in the path cost.
+
+The security labs include a Bellovin-Merritt password-authenticated key
+exchange, a Spectre cache-timing demonstration, and vulnerable/mitigated pairs
+for reflected and stored XSS, SQL authentication bypass, and CSRF.
+
+The reports cover ARP/ICMP behavior across subnet boundaries, ARP and DNS cache
+poisoning, a certificate-authority-backed TLS service, Web SQL injection, and
+binary analysis with Ghidra.
 
 ## Repository map
 
@@ -69,6 +58,9 @@ systems-level attack surfaces connect in practice.
 ```
 
 ## Quick start
+
+The Python examples require Python 3. The routing examples require a C++17
+compiler.
 
 ### TCP chat and file transfer
 
@@ -127,8 +119,6 @@ python vulnerable-app/app.py
 ```
 
 Run `defended-routes/app.py` in the same way to compare the mitigated paths.
-Both examples intentionally contain local-only security demonstrations and are
-not suitable for deployment.
 
 ### Spectre side channel
 
@@ -143,24 +133,8 @@ load.
 
 ## Reports and evidence
 
-Each implementation includes its original report or documentation. The
-`network-security-analysis` track preserves the unique reports after removing
-duplicate PDFs. A short screencast for the application-security experiments is
-available under `security-labs/demo/`.
-
-## Engineering scope
-
-This is a portfolio of individual educational systems projects, not a
-production security suite. Several exercises intentionally omit hardening
-controls so the vulnerable behavior can be observed. The value of the
-repository is in the progression from protocol implementation and packet-level
-reasoning to concrete vulnerability reproduction and mitigation.
-
-## Provenance and usage
-
-The projects were developed with course specifications, public protocol
-descriptions, and selected public references. Original reports retain their
-attribution sections. No new repository-wide license is declared here; consult
-the individual materials and their cited sources before redistribution.
-
-
+Implementation reports sit alongside their source code and supporting figures.
+The full network-security reports are in
+[`network-security-analysis/`](network-security-analysis/). A short demonstration
+of the application-security experiments is available in
+[`security-labs/demo/`](security-labs/demo/).

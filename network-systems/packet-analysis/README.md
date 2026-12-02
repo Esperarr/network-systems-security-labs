@@ -10,4 +10,4 @@ The report covers:
 - DNS query source/destination addresses, query types, and returned records;
 - using display filters and conversation views to isolate protocol traffic.
 
-The original signed-in report is available as `report.pdf`.
+The full analysis and captured output are in `report.pdf`.

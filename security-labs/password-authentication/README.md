@@ -23,5 +23,5 @@ python server.py
 python client.py
 ```
 
-The demo binds to localhost port 4000. Its fixed password and legacy DES step
-are retained for protocol study and are not appropriate for production use.
+The client and server use a fixed password and a legacy DES step, and bind to
+localhost on port 4000.

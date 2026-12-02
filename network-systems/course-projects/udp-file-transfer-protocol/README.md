@@ -4,4 +4,5 @@ A protocol-design exercise using Protocol Buffers (`proto3`) to define an extens
 
 The schema includes versioned request identifiers, sequence numbers, extension fields, authentication, file metadata, chunk retrieval, retry requests, status codes, and checksums.
 
-`assignment-specification.pdf` contains the original course specification.
+`assignment-specification.pdf` defines the wire format and assignment
+requirements.

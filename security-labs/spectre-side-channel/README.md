@@ -18,9 +18,8 @@ gcc -std=c99 -O0 main.c -o spectre
 ./spectre
 ```
 
-The experiment is highly microarchitecture-dependent. It is included for
-authorized security education and must not be used against systems without
-permission.
+The timing behavior depends on the CPU microarchitecture. Run the experiment
+only on systems you own or are authorized to test.
 
 The implementation follows the public Spectre proof-of-concept described in the
 attached report; see that report for references and the detailed analysis.

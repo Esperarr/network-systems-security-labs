@@ -26,9 +26,3 @@ python my_server.py --manual_reply
 ```
 
 Then enter `<client-port> <message>` in the server terminal.
-
-## Scope
-
-This is a networking exercise, not a production messaging protocol. It does not
-provide authentication, transport encryption, framing for arbitrarily
-interleaved messages, or resumable file transfer.

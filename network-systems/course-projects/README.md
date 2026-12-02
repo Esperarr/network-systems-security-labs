@@ -1,6 +1,7 @@
 # Course Projects
 
-Supplementary projects from a network programming course. The collection covers protocol design, UDP socket programming, and automated TCP handshake analysis.
+Network programming projects covering protocol design, UDP sockets, and
+automated TCP handshake analysis.
 
 | Project | Focus |
 | --- | --- |

@@ -1,7 +1,7 @@
 # Network Systems
 
-Implementation and measurement work across transport programming, link-layer
-error detection, routing, packet analysis, and supplementary course projects.
+Implementations and measurements across transport programming, link-layer error
+detection, routing, packet analysis, and network programming projects.
 
 | Project | Concepts |
 | --- | --- |
